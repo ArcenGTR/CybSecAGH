@@ -88,4 +88,6 @@ Such scan shows that ss can help determine only local port while nmap scan helps
 In our case ports are exposed only for local user, while to external users they are closed, therefore more protected.
 
 
+Pull Request:
 
+https://github.com/ArcenGTR/CybSecAGH/pull/4
